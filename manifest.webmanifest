@@ -1,0 +1,28 @@
+{
+  "name": "Meu Laboratório de Código",
+  "short_name": "Lab Código",
+  "description": "Canivete suíço do desenvolvedor: editores, geradores, QR Code, Base64, redes IP e utilitários.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04060b",
+  "theme_color": "#04060b",
+  "lang": "pt-BR",
+  "categories": ["developer", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/lab-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/lab-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
